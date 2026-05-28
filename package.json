@@ -1,0 +1,11 @@
+{
+  "name": "firstname_lastname_national_practical_exam_2026",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Complete StockHub Stock Management System with React, Tailwind, Express and MySQL.",
+  "scripts": {
+    "install:all": "npm install --prefix backend-project && npm install --prefix frontend-project",
+    "backend": "npm run dev --prefix backend-project",
+    "frontend": "npm run dev --prefix frontend-project"
+  }
+}
